@@ -68,7 +68,7 @@ _...If you use a 'files:' prefix and solid compression is enabled, be sure to li
 
 ## Installer Sample script ##
 
-```
+```delphi
 [Files]
 Source: ..\VclStylesinno.dll; DestDir: {app}; Flags: dontcopy
 Source: ..\Styles\Amakrits.vsf; DestDir: {app}; Flags: dontcopy
@@ -95,7 +95,7 @@ end;
 
 ## Uninstaller sample script ##
 
-```
+```delphi
 #define VCLStylesSkinPath "{localappdata}\VCLStylesSkin"
 [Files]
 Source: ..\VclStylesinno.dll; DestDir: {#VCLStylesSkinPath}; Flags: uninsneveruninstall
