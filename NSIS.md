@@ -15,7 +15,7 @@ The installer for the plugin includes **30+ skins** (VCL Styles)  and a set of s
 
 # How apply a style to the installer #
 
-> To use the plugin in a NSIS script you must call the  _LoadVCLStyle_ function, passing the skin name in the _.onInit_ function.
+To use the plugin in a NSIS script you must call the  _LoadVCLStyle_ function, passing the skin name in the _.onInit_ function.
 
 
 ```nsis
@@ -30,7 +30,7 @@ FunctionEnd
 
 # How apply a style to the Uninstaller #
 
-> To use the plugin in a NSIS Uninstaller you must call the  _LoadVCLStyle_ function, passing the skin name in the _un.onInit_ function.
+To use the plugin in a NSIS Uninstaller you must call the _LoadVCLStyle_ function, passing the skin name in the _un.onInit_ function.
 
 ```nsis
 Function un.onInit
@@ -44,7 +44,7 @@ FunctionEnd
 
 # How disable the style in the Non Client Area #
 
-> To disable the style in the nonclient area of the main Window of the wizard you must use the _RemoveStyleNCArea_ function.
+To disable the style in the nonclient area of the main Window of the wizard you must use the _RemoveStyleNCArea_ function.
 
 ```nsis
 Function .onInit
@@ -65,7 +65,6 @@ FunctionEnd
 
 # How disable the style in a control #
 
-
 These images show a installer using some label with custom colors
 
 ![https://theroadtodelphi.files.wordpress.com/2014/07/2014_02_05_18_21_50_nsdialogs_welcome_setup.png](https://theroadtodelphi.files.wordpress.com/2014/07/2014_02_05_18_21_50_nsdialogs_welcome_setup.png)
@@ -78,7 +77,7 @@ If you apply a style the custom colors are not used
 
 ![https://theroadtodelphi.files.wordpress.com/2014/07/2014-02-05-20_44_19-nsdialogs-welcome-setup.png](https://theroadtodelphi.files.wordpress.com/2014/07/2014-02-05-20_44_19-nsdialogs-welcome-setup.png)
 
-> The plugin allow disable the style in any control, only passing the handle to the _RemoveStyleControl_ function.
+The plugin allow disable the style in any control, only passing the handle to the _RemoveStyleControl_ function.
 
 Try this sample
 
@@ -100,4 +99,4 @@ Try this sample
 
 # Installer #
 
-> Download the installer of the plugin from <a href='http://goo.gl/Ab55qH'>here</a>. The current version of the plugin is 1.0.3.5   release Date 20141212
+Download the installer of the plugin from <a href='http://goo.gl/Ab55qH'>here</a>. The current version of the plugin is 1.0.3.5   release Date 20141212
