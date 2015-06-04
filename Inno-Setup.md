@@ -136,4 +136,4 @@ end;
 
 # Download #
 
-> Download the installer of the plugin from <a href='http://goo.gl/Exkewk'>here</a>. The current version of the plugin is 1.4.1.0 release Date 20150118
+Download the installer of the plugin from <a href='http://goo.gl/Exkewk'>here</a>. The current version of the plugin is 1.4.5.0 release Date 20150604
