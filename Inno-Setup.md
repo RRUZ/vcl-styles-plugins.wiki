@@ -137,6 +137,10 @@ begin
 end;
 ```
 
-# Download #
+# Downloads #
 
-Download the installer of the plugin from <a href='http://goo.gl/Exkewk'>here</a>. The current version of the plugin is 1.4.5.0 release Date 20150604
+* <a href='http://goo.gl/Exkewk'>Installer regular version</a>. 
+* <a href='https://dl.dropboxusercontent.com/u/12733424/Blog/VCL%20Styles%20InnoSetup/SetupVCLStylesInno_Lite.exe'>Installer lite version</a>. 
+
+
+The current version of the plugin is 1.5.1.0 release Date 20151027
