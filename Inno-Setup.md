@@ -1,4 +1,7 @@
-![https://theroadtodelphi.files.wordpress.com/2014/12/output_qkrcra.gif](https://theroadtodelphi.files.wordpress.com/2014/12/output_qkrcra.gif)
+
+<p align="left">
+  <img src="https://dl.dropboxusercontent.com/u/12733424/Blog/VCL%20Styles%20InnoSetup/output_6Rb98T.gif" alt="Mix" title="Sample of Inno Setup Styled"/>
+</p>
 
 # Introduction #
 
