@@ -143,4 +143,4 @@ end;
 * <a href='https://dl.dropboxusercontent.com/u/12733424/Blog/VCL%20Styles%20InnoSetup/SetupVCLStylesInno_Lite.exe'>Installer lite version</a>. 
 
 
-The current version of the plugin is 1.5.1.0 release Date 20151027
+The current version of the plugin is 1.5.4.0 release Date 20151029
