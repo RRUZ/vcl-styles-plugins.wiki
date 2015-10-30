@@ -97,6 +97,10 @@ Try this sample
 
 ![https://theroadtodelphi.files.wordpress.com/2014/07/2014-02-05-20_45_56-nsdialogs-welcome-setup.png](https://theroadtodelphi.files.wordpress.com/2014/07/2014-02-05-20_45_56-nsdialogs-welcome-setup.png)
 
-# Installer #
+# Downloads #
 
-Download the installer of the plugin from <a href='http://goo.gl/Ab55qH'>here</a>. The current version of the plugin is 1.0.3.5   release Date 20141212
+* <a href='http://goo.gl/Ab55qH'>Installer regular version</a>. 
+* <a href='https://dl.dropboxusercontent.com/u/12733424/Blog/NSIS%20VCL%20Styles/NSISVCLStyles_Lite.exe'>Installer lite version</a>. 
+
+
+The current version of the plugin is 1.0.4.5   release Date 20151030
