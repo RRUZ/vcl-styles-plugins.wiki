@@ -1,6 +1,6 @@
 
 <p align="left">
-  <img src="https://dl.dropboxusercontent.com/u/12733424/Blog/VCL%20Styles%20InnoSetup/output_6Rb98T.gif" alt="Mix" title="Sample of Inno Setup Styled"/>
+  <img src="https://github.com/RRUZ/vcl-styles-plugins/blob/master/InnoSetup%20plugin/Images%20Site/output_qkrcra.gif" alt="Mix" title="Sample of Inno Setup Styled"/>
 </p>
 
 # Introduction #
