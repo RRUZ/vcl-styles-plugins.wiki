@@ -97,10 +97,10 @@ Try this sample
 
 ![https://theroadtodelphi.files.wordpress.com/2014/07/2014-02-05-20_45_56-nsdialogs-welcome-setup.png](https://theroadtodelphi.files.wordpress.com/2014/07/2014-02-05-20_45_56-nsdialogs-welcome-setup.png)
 
-# Downloads #
+---
 
-* <a href='http://goo.gl/Ab55qH'>Installer regular version</a>. 
-* <a href='https://dl.dropboxusercontent.com/u/12733424/Blog/NSIS%20VCL%20Styles/NSISVCLStyles_Lite.exe'>Installer lite version</a>. 
+Looking for the installer? Check the [Release Area](https://github.com/RRUZ/vcl-styles-plugins/releases/latest) 
+
 
 
 The current version of the plugin is 1.0.5.2  release Date 20160713
