@@ -137,10 +137,6 @@ begin
 end;
 ```
 
-# Downloads #
+---
 
-* <a href='http://goo.gl/Exkewk'>Installer regular version</a>. 
-* <a href='https://dl.dropboxusercontent.com/u/12733424/Blog/VCL%20Styles%20InnoSetup/SetupVCLStylesInno_Lite.exe'>Installer lite version</a>. 
-
-
-The current version of the plugin is 1.5.4.1 release Date 20160713
+Looking for the installer? Check the [Release Area](https://github.com/RRUZ/vcl-styles-plugins/releases/latest) 
